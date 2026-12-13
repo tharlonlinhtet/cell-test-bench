@@ -1,0 +1,9 @@
+# Raw and converted data stay out of git (large, and dataset licences)
+data/raw/
+data/processed/
+results/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.venv/
+*.asv
